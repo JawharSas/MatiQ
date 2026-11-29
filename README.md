@@ -9,11 +9,16 @@ or upload a video, and MatIQ scores it for you: points, advantages, round
 scores, highlights and coaching notes. Then climb the ranked ladder against
 real opponents.
 
+> [!IMPORTANT]
+> **Now stopping updates for this app.** MatIQ V2.6.0 is the last version
+> for a long time: no new updates are planned. You can still download and
+> install it below.
+
 > **MatIQ V2.6.0** · Android · free
 >
 > ### [⬇ Download MatIQ for Android](https://github.com/JawharSas/MatiQ/releases/download/v2.6.0/MatIQ-2.6.0-android.apk)
 >
-> [Release page](https://github.com/JawharSas/MatiQ/releases/tag/v2.6.0) · iPhone: coming later
+> [Release page](https://github.com/JawharSas/MatiQ/releases/tag/v2.6.0) · Android only
 
 ## What you can do
 
@@ -95,14 +100,16 @@ frame, in good light. Scores are a training aid, not an official decision.
 ## Questions
 
 **Is there an iPhone version?**
-Not yet. MatIQ is Android-only during the pre-beta.
+No. MatIQ is Android-only, and with updates stopped no iPhone version is
+planned.
 
 **Why does my phone warn me about the app?**
 Android shows that warning for every app installed from outside the Play
 Store. Only download MatIQ from the links on this page.
 
 **How do I update?**
-Download the newest version from this page and install it over the old one.
+Updates have stopped: V2.6.0 is the last version for a long time. If you
+have an older one, download V2.6.0 from this page and install it over it.
 Your account, matches and rank are saved online, so nothing is lost.
 
 **How do I delete my account or get a copy of my data?**
@@ -152,5 +159,5 @@ Open the post, tap **Report** and choose **Copyright infringement** or
 Copyright Policy in **Settings → Copyright and DMCA**.
 
 **Something isn't working.**
-This is a pre-beta, so expect a few rough edges. Make sure you have the
-latest version from this page, then try again.
+Make sure you have V2.6.0 from this page, then try again. Updates have
+stopped, so no fixes are planned for now.
